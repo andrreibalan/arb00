@@ -1,0 +1,43 @@
+/* assets/css/style.css */
+:root {
+    --primary: #4a6fa5;          /* albastru bisericesc */
+    --primary-dark: #3a5785;
+    --accent: #c9a96e;           /* auriu discret */
+    --gray-dark: #34495e;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+h1, h2, h3, .navbar-brand {
+    font-family: 'Playfair Display', serif;
+}
+
+.navbar {
+    background: var(--gray-dark) !important;
+}
+
+.btn-primary {
+    background: var(--primary);
+    border-color: var(--primary);
+}
+
+.btn-primary:hover {
+    background: var(--primary-dark);
+}
+
+.card-header {
+    background: var(--primary);
+    color: white;
+}
+
+.table-responsive {
+    overflow-x: auto;
+}
+
+@media (max-width: 768px) {
+    .navbar-nav {
+        text-align: center;
+    }
+}
